@@ -45,6 +45,7 @@
   * <https://github.com/sovaai/sova-tts>
   * <https://huggingface.co/bene-ges/tts_ru_hifigan_ruslan>
   * <https://github.com/alphacep/vosk-tts>
+  * [Малёк Ванёк (Tiny Vanya)](https://huggingface.co/region23/tiny-vanya) — компактный локальный синтез русской и английской речи, ONNX и Core ML.
   * <https://github.com/RHVoice>
   * <https://github.com/Tera2Space/TeraTTS>
   * <https://huggingface.co/omogr/xtts-ru-ipa>
