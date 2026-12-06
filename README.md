@@ -138,6 +138,7 @@
   * Wav2VecLM Bond005 <https://huggingface.co/bond005/wav2vec2-large-ru-golos> (version 03.2023)
   * Salute Citrinet <https://github.com/salute-developers/golos>
   * FunASR Russian <https://modelscope.cn/models/damo/speech_UniASR_asr_2pass-ru-16k-common-vocab1664-tensorflow1-offline/summary>
+  * <https://github.com/kymaman/ru-speech-to-text-benchmark> - открытый бенчмарк распознавания русской и смешанной RU/EN речи (CSV-датасет, скрипт нормализации WER `normalize_ru_wer.py`, сравнение облачных ASR, Telegram-ботов и диктовки)
 
 Не тестировались (похуже качеством)
 
