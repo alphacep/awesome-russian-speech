@@ -123,6 +123,10 @@
  * <https://github.com/salute-developers/golos/tree/master/dusha>
  * <https://huggingface.co/datasets/Aniemore/resd_annotated>
 
+# Онлайн-расшифровка
+
+* [Речта](https://rechta.ru/) — онлайн-сервис для расшифровки аудио и видео в текст. Доступен предпросмотр, скачивание полного текста требует подписки.
+
 # Модели для распознавания речи
 
 Сравнение моделей [тут](https://alphacephei.com/nsh/2023/01/22/russian-models.html).
