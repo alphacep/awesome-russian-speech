@@ -143,6 +143,10 @@
 
   * <https://github.com/sovse/base_rus_whisper_stt>
 
+# Распознавание речи в браузере
+
+  * [cv.cm — Речь в текст](https://cv.cm/ru/speech-to-text/) — бесплатная расшифровка аудио и видео на Whisper base / small прямо в браузере (WebGPU или WASM), файлы не загружаются на сервер; экспорт в TXT, SRT и VTT.
+
 # Лингвистика (списки слов, морфология)
 
   * <http://aot.ru>
